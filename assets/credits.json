@@ -1,0 +1,46 @@
+{
+  "tres-leches": {
+    "src": "assets/img/tres-leches.webp",
+    "title": "Tres Leche Cake",
+    "creator": "neil conway",
+    "creator_url": "https://www.flickr.com/photos/30934989@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/30934989@N06/7069004575",
+    "source": "flickr"
+  },
+  "cheesecake-frutos-rojos": {
+    "src": "assets/img/cheesecake-frutos-rojos.webp",
+    "title": "Berry cheesecake",
+    "creator": "quinn.anya",
+    "creator_url": "https://www.flickr.com/photos/53326337@N00",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/53326337@N00/3123106537",
+    "source": "flickr"
+  },
+  "sandwich-pollo-palta": {
+    "src": "assets/img/sandwich-pollo-palta.webp",
+    "title": "Chicken schnitzel sandwich at Dukes",
+    "creator": "ultrakml",
+    "creator_url": "https://www.flickr.com/photos/34948727@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/34948727@N00/10687506516",
+    "source": "flickr"
+  },
+  "cuchareable": {
+    "src": "assets/img/cuchareable.webp",
+    "title": "pumpkin pudding trifle in a mason jar next to cookies on a table",
+    "creator": "PersonalCreations.com",
+    "creator_url": "https://www.flickr.com/photos/127294011@N07",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/127294011@N07/15628352130",
+    "source": "flickr"
+  }
+}
